@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 40px 20px;
+  background: #f5f7fb;
+  color: #172033;
+  font-family: Arial, Tahoma, sans-serif;
+  line-height: 1.65;
+}
+main { max-width: 900px; margin: 0 auto; }
+h1 { margin-top: 0; }
+code { padding: 2px 6px; background: #e8edf5; border-radius: 5px; }
+section { margin: 18px 0; padding: 18px 22px; background: white; border: 1px solid #e2e8f0; border-radius: 12px; }
